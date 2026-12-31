@@ -1,30 +1,56 @@
 # Hi there, I'm Ankush Raut! 👋
 
-## 🚀 About Me
-
-I am a **Python Developer** and **Data Scientist** with expertise in **algorithmic trading**, **data visualization**, and **machine learning**. My passion lies in transforming complex data into actionable insights that drive **strategic decision-making** and optimize **trading performance**.
-
-I specialize in building **interactive dashboards**, optimizing machine learning models, and implementing **advanced data analysis techniques** to uncover trends and insights.
+**Data Scientist & Python Developer** building machine learning models, real-time data pipelines, and dashboards for financial trading. Working in data and automation since 2019.
 
 ---
 
-## 🔥 Key Highlights
+## 💼 Experience
 
--   **Data Visualization**: Developed **interactive dashboards** using **Dash** for real-time insights.
--   **Algorithmic Trading**: Designed and optimized **trading strategies** using **feature engineering**.
--   **Machine Learning**: Built high-accuracy models using **SHAP, XGBoost, LightGBM, and Scikit-learn**.
--   **Performance Optimization**: Improved efficiency by **20%** through **code optimization**.
--   **Data Analysis**: Conducted in-depth **exploratory data analysis (EDA)** for informed decision-making.
--   **Data Verification**: Co-developed a **data integrity verification system** to enhance accuracy and streamline workflows.
+**Data Scientist & Python Developer** · Third Eye Incorporation (Remote) · *Jun 2023 – Present*
+
+-   Build ML models that forecast trade outcomes, improve strategies, and support risk assessment.
+-   Develop multi-threaded pipelines that collect and process real-time market data from the ThetaData and Fyers APIs.
+-   Create real-time dashboards and alerts for traders.
+-   Improved C# applications with automation and secure file transfer, reducing manual work by 40%.
+
+**Project Engineer** · Microverse Automation Pvt. Ltd., Pune · *May 2019 – May 2022*
+
+-   Built data preprocessing pipelines and predictive models using clustering and classification.
+-   Optimized SQL queries and database structures for faster data retrieval.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🚀 Open-Source Projects
 
--   **Languages & Libraries**: Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, Keras
--   **Machine Learning**: XGBoost, LightGBM, CatBoost, Random Forest, SHAP, Feature Engineering
--   **Data Visualization**: Dash, Matplotlib, Seaborn, Plotly
--   **Development & IDEs**: Jupyter Notebook, PyCharm, VS Code, DataSpell, Anaconda
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**Agentic-Chat**](https://github.com/rautankush0708/Agentic-Chat) | AI copilot for demand forecasting data: turns plain-English questions into validated SQL and explains the results, with voice input and spoken replies | Flask, SQLite, React, LLM APIs |
+| [**Demand Pattern Taxonomy**](https://github.com/rautankush0708/demand-pattern-taxonomy) ([docs](https://rautankush0708.github.io/demand-pattern-taxonomy/)) | Reference for classifying demand signals across 12 dimensions and 65 segments, with Python helpers for core metrics and trend detection | Python, NumPy, SciPy, MkDocs |
+
+## 📈 Trading & Automation Projects
+
+*Source code is not public.*
+
+-   **MLTradeMaster**: forecasts trade results with XGBoost and CatBoost, with a Dash interface for SHAP and LIME explanations.
+-   **CryptoArb**: spots crypto arbitrage opportunities in real time from L1/L2 order books across exchanges, using CCXT and Dash.
+-   **TradesAnalyzer**: analyzes trading data for PnL and Sharpe ratio, with Excel dashboards and live Telegram alerts.
+-   **C# Deploy**: automates C# deployments to local and remote servers, from Git clone and MSBuild to secure file transfer.
+
+---
+
+## 🛠️ Tech Stack
+
+-   **Languages**: Python, SQL, C#
+-   **Machine Learning**: Scikit-learn, XGBoost, LightGBM, CatBoost, TensorFlow, Keras, SHAP, LIME
+-   **Data & Visualization**: Pandas, NumPy, Dash, Plotly, Matplotlib, Seaborn
+-   **Trading & APIs**: CCXT, WebSocket, ThetaData, Fyers
+-   **Backend & Tools**: Flask, MySQL, Git, MSBuild, Jupyter, PyCharm, VS Code
+
+---
+
+## 🎓 Education
+
+**Bachelor of Electrical Engineering** · Sant Gadge Baba Amravati University · 2018
 
 ---
 
@@ -32,9 +58,4 @@ I specialize in building **interactive dashboards**, optimizing machine learning
 
 -   **LinkedIn**: [linkedin.com/in/rautankush070894](https://www.linkedin.com/in/rautankush070894)
 -   **Email**: [rautankush0708@gmail.com](mailto:rautankush0708@gmail.com)
--   **GitHub**: [github.com/rautankush0708](https://github.com/rautankush0708)
 -   **Portfolio**: [rautankush0708.github.io](https://rautankush0708.github.io)
-
----
-
-### 🚀 Always Learning | Problem Solver | Passionate about Data & Trading 📈
