@@ -4,7 +4,7 @@
 
 I am a **Python Developer** and **Data Scientist** with expertise in **algorithmic trading**, **data visualization**, and **machine learning**. My passion lies in transforming complex data into actionable insights that drive **strategic decision-making** and optimize **trading performance**.
 
-I am specialize in building **interactive dashboards**, optimizing machine learning models, and implementing **advanced data analysis techniques** to uncover trends and insights.
+I specialize in building **interactive dashboards**, optimizing machine learning models, and implementing **advanced data analysis techniques** to uncover trends and insights.
 
 ---
 
@@ -32,8 +32,8 @@ I am specialize in building **interactive dashboards**, optimizing machine learn
 
 -   **LinkedIn**: [linkedin.com/in/rautankush070894](https://www.linkedin.com/in/rautankush070894)
 -   **Email**: [rautankush0708@gmail.com](mailto:rautankush0708@gmail.com)
--   **GitHub**: [github.com/your-username](https://github.com/your-username)
--   **Portfolio**: rautankush0708.github.io
+-   **GitHub**: [github.com/rautankush0708](https://github.com/rautankush0708)
+-   **Portfolio**: [rautankush0708.github.io](https://rautankush0708.github.io)
 
 ---
 
